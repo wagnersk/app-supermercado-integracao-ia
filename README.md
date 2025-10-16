@@ -1,0 +1,1 @@
+# app-supermercado-integracao-ia
